@@ -1,70 +1,22 @@
-# Getting Started with Create React App
+# Cinematic Netflix Clone 🎬
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A highly responsive Netflix frontend clone engineered using **React**, **Tailwind CSS**, and **The Movie Database (TMDB) API**.
 
-## Available Scripts
+## Features 🚀
+* **Dynamic Header Banner:** Pulls a completely randomized Netflix Original backdrop image on page refresh with smart title fallback and text truncation properties.
+* **Sticky Navigation Bar:** A transparent header overlay containing global navigation menus that smoothly transitions to a solid black background upon scroll.
+* **Horizontal Category Rows:** Custom-styled scrolling galleries mapping specific genres (Trending, Top Rated, Action, Horror, etc.) complete with fluid hover-scale transitions.
+* **Interactive Preview Modal:** Clicking any movie card dims the background layout, extracts official video metadata streams straight from TMDB media servers, and overlays a working YouTube preview window alongside contextual title descriptions and match grids.
 
-In the project directory, you can run:
+## Built With 🛠️
+* **React.js** (Hooks, State Management, Custom Lifecycle Effects)
+* **Tailwind CSS** (Utility-first styling, Flexbox alignment, Custom transitions)
+* **Axios** (Base instance API configuration)
+* **TMDB API** (Official movie video data, similar recommendation endpoints)
+* **React-YouTube** (Native video player component integration)
 
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Setup and Installation 💻
+1. Clone the repository and navigate inside the folder.
+2. Run `npm install` to download dependencies.
+3. Paste your TMDB v3 API Key inside `src/requests.js`.
+4. Fire up the local environment using `npm start`.
